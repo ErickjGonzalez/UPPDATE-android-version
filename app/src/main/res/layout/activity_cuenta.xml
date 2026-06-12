@@ -1,0 +1,192 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:weightSum="1">
+
+        <!-- Nombre Completo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre Completo"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre Completo"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Correo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Correo"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correo"
+            android:textSize="14sp"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Teléfono -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Teléfono"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teléfono"
+            android:textSize="14sp"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Fecha de Nacimiento -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fecha de Nacimiento"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_birthdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha de Nacimiento"
+            android:textSize="14sp"
+            android:inputType="date"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Municipio -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Municipio"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_municipio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Municipio"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Lengua Indígena -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lengua Indígena"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/et_lengua_indigena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lengua Indígena"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Discapacidad Visual -->
+        <CheckBox
+            android:id="@+id/cb_discapacidad_visual"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discapacidad Visual"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Discapacidad Auditiva -->
+        <CheckBox
+            android:id="@+id/cb_discapacidad_auditiva"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discapacidad Auditiva"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Discapacidad Motriz -->
+        <CheckBox
+            android:id="@+id/cb_discapacidad_motriz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discapacidad Motriz"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Discapacidad Otra -->
+        <CheckBox
+            android:id="@+id/cb_discapacidad_otra"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discapacidad Otra"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <EditText
+            android:id="@+id/et_discapacidad_otra_texto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Especificar otra discapacidad"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"
+            android:enabled="false"/> <!-- Inicialmente deshabilitado para edición -->
+
+        <!-- Botón de Editar -->
+        <Button
+            android:id="@+id/btn_edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Editar"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#6A1B9A"
+            android:textColor="@android:color/white"
+            android:padding="12dp" />
+
+        <!-- Botón de Guardar Cambios -->
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar Cambios"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#6A1B9A"
+            android:textColor="@android:color/white"
+            android:padding="12dp"
+            android:visibility="gone" /> <!-- Inicialmente oculto -->
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,374 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".Conocenos.ConocenosActivity">
+
+    <!-- Barra de navegación superior -->
+    <include
+        android:id="@+id/top_bar"
+        layout="@layout/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />
+
+    <!-- Contenedor principal -->
+    <FrameLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="72dp"
+        android:layout_marginBottom="56dp" />
+
+    <!-- ScrollView para contenido desplazable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+    android:layout_marginBottom="56dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Logo de la universidad -->
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/logo_upp2"
+                android:contentDescription="Logo UPP2"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Título (centrado) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UNIVERSIDAD POLITECNICA DE PACHUCA"
+                android:textSize="20sp"
+                android:textColor="#4D1E65"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:textStyle="bold"/>
+
+            <!-- Descripción -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Institución de Educación Superior que ofrece programas académicos de calidad en ciencia, tecnología e ingeniería."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:lineSpacingExtra="2sp"
+                android:gravity="start|top"
+                android:textAlignment="viewStart"
+                android:justificationMode="inter_word" />
+
+
+            <!-- Descripción de la Oferta Educativa -->
+            <TextView
+                android:id="@+id/tv_oferta_descripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bienvenidos a la Oferta Educativa de la UPP.\nAquí encontrarás una amplia gama de programas académicos diseñados para impulsar tu crecimiento profesional y personal.\nEn la Universidad Politécnica de Pachuca, nos enorgullece ofrecer una educación superior de excelencia, enfocada en la formación integral de nuestros estudiantes y en prepararlos para enfrentar los desafíos del mundo laboral."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginBottom="24dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:lineSpacingExtra="2sp"
+                android:gravity="start|top"
+                android:textAlignment="viewStart"
+                android:justificationMode="inter_word" />
+
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Licenciaturas -->
+                <LinearLayout
+                    android:id="@+id/layout_licenciaturas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#E0E0E0"
+                    android:padding="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tv_titulo_licenciaturas"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Licenciaturas"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#6A1B9A" />
+
+                    <LinearLayout
+                        android:id="@+id/lista_licenciaturas"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:paddingTop="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Médico Cirujano"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Terapia Física"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Ingenierías -->
+                <LinearLayout
+                    android:id="@+id/layout_ingenierias"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#E0E0E0"
+                    android:padding="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tv_titulo_ingenierias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ingenierías"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#6A1B9A" />
+
+                    <LinearLayout
+                        android:id="@+id/lista_ingenierias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:paddingTop="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Biomédica"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Biotecnología"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <!-- Otros ingenierías... -->
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Especialidades -->
+                <LinearLayout
+                    android:id="@+id/layout_especialidades"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#E0E0E0"
+                    android:padding="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tv_titulo_especialidades"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Especialidades"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#6A1B9A" />
+
+                    <LinearLayout
+                        android:id="@+id/lista_especialidades"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:paddingTop="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Seguridad Informática"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Biotecnología Ambiental"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <!-- Otros especialidades... -->
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Maestrías -->
+                <LinearLayout
+                    android:id="@+id/layout_maestrias"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#E0E0E0"
+                    android:padding="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tv_titulo_maestrias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Maestrías"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#6A1B9A" />
+
+                    <LinearLayout
+                        android:id="@+id/lista_maestrias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:paddingTop="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Tecnologías de la Información y Comunicaciones"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Biotecnología"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <!-- Otros maestrías... -->
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Doctorados -->
+                <LinearLayout
+                    android:id="@+id/layout_doctorados"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#E0E0E0"
+                    android:padding="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tv_titulo_doctorados"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Doctorados"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#6A1B9A" />
+
+                    <LinearLayout
+                        android:id="@+id/lista_doctorados"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:paddingTop="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Ciencias y Tecnologías Avanzadas"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="• Ciencias en Biotecnología"
+                            android:textSize="16sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                </LinearLayout>
+
+            <!-- Botón -->
+            <Button
+                android:id="@+id/btnRegistra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Regístrate como aspirante"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="72dp"
+                android:backgroundTint="#B852CD"
+                android:textColor="#FFFFFF"/>
+
+                </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Barra de navegación inferior -->
+    <include
+        android:id="@+id/bottom_nav"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Carreras"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Inicio"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Eventos"
+        android:textColor="@android:color/white" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

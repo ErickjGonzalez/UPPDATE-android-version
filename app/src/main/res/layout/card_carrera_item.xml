@@ -1,0 +1,86 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:backgroundTint="@android:color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <!-- Imagen de la carrera -->
+        <ImageView
+            android:id="@+id/carreraImage"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/carrera_image"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+
+        <!-- Nombre de la carrera -->
+        <TextView
+            android:id="@+id/tvNombreCarrera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingeniería en Sistemas"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#003B73"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Barra de separación -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="2dp"
+            android:background="@color/purple_700"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Descripción de la carrera -->
+        <TextView
+            android:id="@+id/tvDescripcionCarrera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Formación en el desarrollo y gestión de sistemas informáticos."
+            android:textSize="16sp"
+            android:textColor="#616161"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Coordinador de la carrera -->
+        <TextView
+            android:id="@+id/tvDirectorCarrera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Coordinador: Dr. Juan Pérez"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Duración de la carrera -->
+        <TextView
+            android:id="@+id/tvDuracionCarrera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Duración: 4 años"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Botón de más información -->
+        <Button
+            android:id="@+id/btnMasInformacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Más información"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button"
+            android:layout_marginTop="8dp" />
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

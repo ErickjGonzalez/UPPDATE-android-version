@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">UPPDATE</string>
+
+    <!-- Cadenas para activity_profile.xml -->
+    <string name="profile_image">Imagen de perfil</string>
+    <string name="user_name">Juan Pérez</string>
+    <string name="last_login">Última sesión 13/06/25</string>
+    <string name="logout">Salir</string>
+    <string name="account">Cuenta</string>
+    <string name="information">Información</string>
+    <string name="tools">Herramientas</string>
+    <string name="support">Soporte</string>
+    <string name="app_version">Versión app</string>
+    <string name="favorites">Favoritas</string>
+    <string name="theme">Tema</string>
+
+    <!-- Listas de opciones -->
+    <string-array name="genero_options">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>No binario</item>
+        <item>Prefiero no decirlo</item>
+        <item>Otro</item>
+    </string-array>
+    !-- Nuevas strings para convocatorias -->
+    <string name="ver_pdf">Ver PDF</string>
+    <string name="descargar_pdf">Descargar PDF</string>
+    <string name="content_description_convocatoria_imagen">Imagen de la convocatoria</string>
+    <string name="sin_fecha">Sin fecha</string>
+    <string name="error_cargar_imagen">Error al cargar imagen</string>
+
+    <string-array name="discapacidad_options">
+        <item>No</item>
+        <item>Auditiva</item>
+        <item>Visual</item>
+        <item>Motriz</item>
+        <item>Otra</item>
+    </string-array>
+
+    <string-array name="lengua_options">
+        <item>No</item>
+        <item>Náhuatl</item>
+        <item>Hñähñu (otomí)</item>
+        <item>Otra</item>
+    </string-array>
+</resources>

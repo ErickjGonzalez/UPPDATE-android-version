@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Perfil del usuario -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Imagen de perfil -->
+            <ImageView
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:src="@drawable/ic_user"
+                android:contentDescription="@string/profile_image"
+                app:tint="#6A1B9A"
+                android:layout_marginEnd="16dp" />
+
+            <!-- Información del usuario -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp">
+
+                <!-- Nombre de usuario -->
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/user_name"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:textStyle="bold" />
+
+                <!-- Última sesión -->
+                <TextView
+                    android:id="@+id/tv_last_login"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/last_login"
+                    android:textSize="14sp"
+                    android:textColor="#666666" />
+            </LinearLayout>
+
+            <!-- Botón de logout -->
+            <Button
+                android:id="@+id/btn_logout"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/logout"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#6A1B9A"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:layout_gravity="center_vertical" />
+        </LinearLayout>
+
+        <!-- Espacio antes de opciones -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <!-- Opciones de perfil -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Opción Cuenta -->
+            <LinearLayout
+                android:id="@+id/layoutCuenta"
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_user"
+                    android:layout_marginEnd="12dp" />
+
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/account" />
+            </LinearLayout>
+
+
+            <!-- Opción Información -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_info"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/information" />
+            </LinearLayout>
+
+            <!-- Opción Herramientas -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_tools"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools" />
+            </LinearLayout>
+
+            <!-- Opción Soporte -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_support"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/support" />
+            </LinearLayout>
+
+            <!-- Opción Versión app -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_version"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_version" />
+            </LinearLayout>
+
+            <!-- Opción Favoritas -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:id="@+id/btnFavoritos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_star"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/favorites" />
+            </LinearLayout>
+
+            <!-- Opción Tema -->
+            <LinearLayout
+                style="@style/ProfileOption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <ImageView
+                    style="@style/ProfileOptionIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_theme"
+                    android:layout_marginEnd="12dp" />
+                <TextView
+                    style="@style/ProfileOptionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/theme" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

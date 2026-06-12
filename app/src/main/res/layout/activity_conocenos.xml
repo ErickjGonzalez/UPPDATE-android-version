@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".Conocenos.ConocenosActivity">
+
+    <!-- Barra de navegación superior -->
+    <include
+        android:id="@+id/top_bar"
+        layout="@layout/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />
+
+    <!-- Contenido principal -->
+    <!-- Contenido principal -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:layout_marginTop="56dp"
+    android:layout_marginBottom="56dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Logo de la universidad -->
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/logo_upp2"
+                android:contentDescription="Logo UPP2"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Título (centrado) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UNIVERSIDAD POLITECNICA DE PACHUCA"
+                android:textSize="20sp"
+                android:textColor="#631891"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:textStyle="bold"/>
+
+            <!-- Descripción -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Institución de educación superior que ofrece programas académicos de calidad en ciencia, tecnología e ingeniería."
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp"
+                android:gravity="center"/>
+            <TextView
+                android:id="@+id/tv_social_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Redes sociales"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Redes sociales -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="32dp">
+
+                <!-- Facebook Icon -->
+                <ImageButton
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_facebook"
+                    android:contentDescription="Facebook"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:scaleType="centerInside"
+                    android:onClick="openFacebook" />
+
+                <!-- Chrome Icon -->
+                <ImageButton
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_chrome"
+                    android:contentDescription="Chrome"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:scaleType="centerInside"
+                    android:onClick="openChrome"
+                    android:layout_marginLeft="16dp" />
+
+                <!-- Instagram Icon -->
+                <ImageButton
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_instagram"
+                    android:contentDescription="Instagram"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:scaleType="centerInside"
+                    android:onClick="openInstagram"
+                    android:layout_marginLeft="16dp" />
+
+            </LinearLayout>
+
+
+            <!-- Botón -->
+            <Button
+                android:id="@+id/btnRegistra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Regístrate como aspirante"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="72dp"
+                android:backgroundTint="#AE45C4"
+                android:textColor="#FFFFFF"/>
+
+            <TextView
+                android:id="@+id/tv_directorio_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Directorio por carrera"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Card con información -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/card_background"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <!-- Rectoría -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rectoría"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="upp@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2200"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Secretaría Académica -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Secretaría Académica"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="secretariaacademica@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2205"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Biomédica -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Biomédica"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="biomedica@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2504"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Biotecnología -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Biotecnología"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="biotecnologia@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2479"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Industrial -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Industrial"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="industrial@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2483"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Financiera -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Financiera"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="financiera@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2469"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Mecánica Automotriz -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Mecánica Automotriz"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="mecanica_automotriz@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2223"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Ingeniería Mecatrónica -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingeniería Mecatrónica"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="mecatronica@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2483"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Tecnologías de la Información e Innovación Digital -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tecnologías de la Información e Innovación Digital"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="tiid@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2221"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Licenciatura Médico Cirujano -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Licenciatura Médico Cirujano"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="medico_cirujano@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 3014"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Licenciatura Terapia Física -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Licenciatura Terapia Física"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="terapia_fisica@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2216"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Departamento de educación continua y a distancia -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Departamento de educación continua y a distancia"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="adistancia@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2316"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Secretaría administrativa -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/card_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Secretaría administrativa"
+                        android:textSize="18sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="administracion@upp.edu.mx"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ext: 2464 y 2213"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Imagen -->
+            <ImageView
+                android:layout_width="300dp"
+                android:layout_height="200dp"
+                android:src="@drawable/imagen_upp"
+                android:contentDescription="Imagen UPP"
+                android:layout_marginTop="32dp"/>
+
+            <!-- Mensaje -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿Quieres formar parte de nuestra comunidad?"
+                android:textSize="18sp"
+                android:textColor="#6A1B9A"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Barra de navegación inferior -->
+    <include
+        android:id="@+id/bottom_nav"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+
+    <ImageView
+        android:id="@+id/logo_upp2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/logo_upp2"
+    android:layout_centerHorizontal="true"
+    android:layout_marginTop="50dp" />
+
+    <!-- Título UPP -->
+    <TextView
+        android:id="@+id/tv_upp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UPP"
+        android:textSize="30sp"
+        android:textColor="#6A1B9A"
+        android:layout_below="@id/logo_upp2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Subtítulo de la universidad -->
+    <TextView
+        android:id="@+id/tv_universidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UNIVERSIDAD POLITECNICA DE PACHUCA"
+        android:textSize="18sp"
+        android:textColor="#6A1B9A"
+        android:layout_below="@id/tv_upp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp" />
+
+    <!-- Título de verificar acceso -->
+    <TextView
+        android:id="@+id/tv_verificar_acceso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="verificar acceso"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:layout_below="@id/tv_universidad"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Descripción -->
+    <TextView
+        android:id="@+id/tv_descripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No te preocupes, te ayudamos a recuperar tu cuenta."
+        android:textSize="16sp"
+        android:textColor="#141214"
+        android:layout_below="@id/tv_verificar_acceso"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Ingresar el código (Campos de texto) -->
+    <LinearLayout
+        android:id="@+id/code_input_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/tv_descripcion"
+        android:layout_marginTop="24dp"
+        android:gravity="center">
+
+        <EditText
+            android:id="@+id/et_code1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="–"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:inputType="none"
+            android:importantForAccessibility="yes" />
+
+        <EditText
+            android:id="@+id/et_code2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="–"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:inputType="none"
+            android:importantForAccessibility="yes" />
+
+        <EditText
+            android:id="@+id/et_code3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="–"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:inputType="none"
+            android:importantForAccessibility="yes" />
+
+        <EditText
+            android:id="@+id/et_code4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="–"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:inputType="none"
+            android:importantForAccessibility="yes" />
+    </LinearLayout>
+
+    <!-- Botón de verificar -->
+    <Button
+        android:id="@+id/btn_verificar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Verificar"
+        android:textColor="#FFFFFF"
+        android:background="#6A1B9A"
+        android:layout_below="@id/code_input_layout"
+        android:layout_marginTop="24dp" />
+
+    <!-- Botón de regresar -->
+    <Button
+        android:id="@+id/btn_regresar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Regresar"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/btn_verificar"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+</RelativeLayout>

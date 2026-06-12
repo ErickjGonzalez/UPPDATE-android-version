@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <!-- Contenedor principal de contenido -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Barra superior -->
+        <include
+            android:id="@+id/top_bar"
+            layout="@layout/top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <!-- Botón estrella para guardar la carrera -->
+
+        <!-- ScrollView para contenido desplazable -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="56dp">
+
+            <!-- Contenedor único para todos los elementos dentro del ScrollView -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Nombre de la carrera -->
+                <TextView
+                    android:id="@+id/tvDetalleNombre"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ingeniería en Software"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C3E50"
+                    android:layout_marginBottom="8dp"
+                    android:layout_gravity="center_horizontal" />
+
+                <!-- Descripción de la carrera -->
+                <TextView
+                    android:id="@+id/tvDetalleDescripcion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#7F8C8D"
+                    android:layout_marginBottom="24dp"
+                    android:layout_gravity="center_horizontal"
+                    android:paddingHorizontal="20dp" />
+
+                <!-- Distribución de las Cards -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="32dp"
+                    android:layout_gravity="center_horizontal"
+                    android:columnOrderPreserved="false"
+                    android:rowCount="1"
+                    android:padding="8dp">
+
+                    <!-- Card: Coordinador -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        app:cardElevation="8dp"
+                        app:cardCornerRadius="16dp"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#F2F3F4">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Coordinador"
+                                android:textSize="18sp"
+                                android:textColor="#2C3E50"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/ic_coordinador"
+                                android:contentDescription="Coordinador" />
+
+                            <TextView
+                                android:id="@+id/tvDetalleCoordinador"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Coordinador"
+                                android:textSize="16sp"
+                                android:textColor="#2C3E50"
+                                android:layout_marginTop="12dp" />
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Card: Duración -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        app:cardElevation="8dp"
+                        app:cardCornerRadius="16dp"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#ECF0F1">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Duración"
+                                android:textSize="18sp"
+                                android:textColor="#2C3E50"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/ic_duration"
+                                android:contentDescription="Duración" />
+
+                            <TextView
+                                android:id="@+id/tvDetalleDuracion"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Duración"
+                                android:textSize="16sp"
+                                android:textColor="#2C3E50"
+                                android:layout_marginTop="12dp" />
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Card: Modalidad -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        app:cardElevation="8dp"
+                        app:cardCornerRadius="16dp"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#D5DBDB">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Modalidad"
+                                android:textSize="18sp"
+                                android:textColor="#2C3E50"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/ic_modalidad"
+                                android:contentDescription="Modalidad" />
+
+                            <TextView
+                                android:id="@+id/tvModalidad"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Modalidad"
+                                android:textSize="16sp"
+                                android:textColor="#2C3E50"
+                                android:layout_marginTop="12dp" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                </GridLayout>
+
+                <!-- Card adicional: Plan de estudios -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#E8F6F3">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Plan de estudios"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_plan_estudios"
+                            android:contentDescription="Plan de estudios" />
+
+                        <TextView
+                            android:id="@+id/tvPlanEstudios"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Plan de estudios"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: Perfil de ingreso -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#E8F6F3">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Perfil de ingreso"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_perfil_ingreso"
+                            android:contentDescription="Perfil de ingreso"/>
+
+                        <TextView
+                            android:id="@+id/tvPerfilIngreso"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Perfil de ingreso"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: Campo profesional -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#ECF0F1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Campo profesional"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_campo_profesional"
+                            android:contentDescription="Campo profesional"/>
+
+                        <TextView
+                            android:id="@+id/tvCampoProfesional"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Campo profesional"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: Áreas de especialización -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#D5DBDB">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Áreas de especialización"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_areas_especializacion"
+                            android:contentDescription="Áreas de especialización"/>
+
+                        <TextView
+                            android:id="@+id/tvAreasEspecializacion"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Áreas de especialización"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: Testimonios -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="32dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#A9DFBF">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Testimonios"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_testimonios"
+                            android:contentDescription="Testimonios"/>
+
+                        <TextView
+                            android:id="@+id/tvTestimonios"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Testimonios"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: Ubicación del edificio -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="32dp"
+                    app:cardElevation="8dp"
+                    app:cardCornerRadius="16dp"
+                    android:backgroundTint="#B2EBF2">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Ubicación del edificio"
+                            android:textSize="18sp"
+                            android:textColor="#2C3E50"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_ubicacion_edificio"
+                            android:contentDescription="Ubicación del edificio"/>
+
+                        <TextView
+                            android:id="@+id/tvUbicacionEdificio"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Ubicación del edificio"
+                            android:textSize="16sp"
+                            android:textColor="#2C3E50"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Barra de navegación inferior fija -->
+    <include
+        android:id="@+id/bottom_nav"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom" /> <!-- Fija la barra en la parte inferior -->
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Carreras"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Inicio"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Eventos"
+        android:textColor="@android:color/white" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

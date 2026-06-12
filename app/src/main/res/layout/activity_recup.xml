@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Logo de la universidad -->
+    <ImageView
+        android:id="@+id/logo_upp2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/logo_upp2"
+    android:layout_centerHorizontal="true"
+    android:layout_marginTop="50dp" />
+
+    <!-- Título UPP -->
+    <TextView
+        android:id="@+id/tv_upp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UPP"
+        android:textSize="30sp"
+        android:textColor="#6A1B9A"
+        android:layout_below="@id/logo_upp2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Subtítulo de la universidad -->
+    <TextView
+        android:id="@+id/tv_universidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UNIVERSIDAD POLITECNICA DE PACHUCA"
+        android:textSize="18sp"
+        android:textColor="#6A1B9A"
+        android:layout_below="@id/tv_upp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp" />
+
+    <!-- Título de recuperar acceso -->
+    <TextView
+        android:id="@+id/tv_recuperar_acceso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recuperar acceso"
+        android:textSize="20sp"
+        android:textColor="#0D0C0E"
+        android:layout_below="@id/tv_universidad"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Descripción -->
+    <TextView
+        android:id="@+id/tv_descripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No te preocupes, te ayudamos a recuperar tu cuenta."
+        android:textSize="16sp"
+        android:textColor="#09040B"
+        android:layout_below="@id/tv_recuperar_acceso"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Campo de texto para correo electrónico -->
+    <EditText
+        android:id="@+id/et_email"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Ingresa tu correo"
+        android:inputType="textEmailAddress"
+        android:layout_below="@id/tv_descripcion"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/edit_text_background"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:textColor="#000000"
+    android:textColorHint="#BDBDBD"/>
+
+    <!-- Botón de continuar -->
+    <Button
+        android:id="@+id/btn_continuar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Continuar"
+        android:textColor="#FFFFFF"
+        android:background="#6A1B9A"
+        android:layout_below="@id/et_email"
+        android:layout_marginTop="24dp" />
+
+    <!-- Botón de regresar -->
+    <Button
+        android:id="@+id/btn_regresar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Regresar"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/btn_continuar"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+</RelativeLayout>
